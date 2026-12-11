@@ -25,3 +25,12 @@
 - 계정 이메일은 `bib****95@gmail.com`처럼 일부를 가렸다.
 - OAuth Client ID·Secret, API 키는 문서와 캡처 어디에도 넣지 않았다. 인증 파일은 이 저장소 밖에 보관한다.
 - 캡처 속 작성자 이름과 프로필 사진은 흐리게 처리했다.
+
+## 인증 정보 보관과 교체 계획
+
+| 인증 정보 | 보관 위치 | 교체 계획 |
+|---|---|---|
+| Google OAuth 클라이언트 (Client ID·Secret) | Google Cloud 프로젝트 `codyssey-3-1`, 내려받은 JSON 파일은 PC의 별도 폴더 (저장소 밖) | 미션 제출 후 Secret을 새로 발급하고 예전 Secret은 삭제 |
+| Make의 Google 연결 | Make 계정의 Connections | 미션 종료 후 사용하지 않으면 연결 삭제 |
+| n8n 자격 증명 (Gmail·Sheets·Gemini) | 내 PC에 설치한 n8n 안의 Credentials (암호화 저장) | Gemini API 키는 미션 후 새로 발급, 안 쓰는 자격 증명은 삭제 |
+| Google 계정 권한 | 테스트 계정의 '서드 파티 앱 액세스' | 미션 종료 후 Make·n8n 앱 권한 해제 |
